@@ -5,3 +5,11 @@ node_modules/
 .next/
 *.exe
 *.tsbuildinfo
+portfolio.dump
+portfolio-source.tar.gz
+.deploy/
+gha-creds-*.json
+portfolio.dump
+portfolio-source.tar.gz
+backend/MAIN_GO_GUIDE.md
+backend/CONTACT_EMAIL.md
